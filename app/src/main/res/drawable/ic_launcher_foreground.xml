@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- large frame -->
+    <path android:pathData="M32,34 h44 v40 h-44 z"
+        android:strokeColor="#FFFFFF" android:strokeWidth="4" android:fillColor="#00000000"
+        android:strokeLineJoin="round" />
+    <!-- small resized photo -->
+    <path android:pathData="M32,56 h20 v18 h-20 z" android:fillColor="#FFFFFF" />
+    <!-- shrink arrow -->
+    <path android:pathData="M70,40 L58,52 M58,43 L58,52 L67,52"
+        android:strokeColor="#FFFFFF" android:strokeWidth="4" android:fillColor="#00000000"
+        android:strokeLineCap="round" android:strokeLineJoin="round" />
+</vector>

@@ -1,0 +1,31 @@
+# Gradle / build output
+.gradle/
+build/
+/app/build/
+/app/release/
+/app/debug/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+.kotlin/
+
+# Machine-specific
+local.properties
+
+# Signing keys and secrets: never commit these
+*.jks
+*.keystore
+keystore.properties
+
+# Built packages (attach APKs to GitHub Releases instead)
+*.apk
+*.aab
+output-metadata.json
+
+# OS clutter
+.DS_Store
+Thumbs.db
